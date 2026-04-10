@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aviation Club Registration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="logo">
+            <img src="./img/logo.png" alt="Logo">
+        </div>
+        <h1 class="title"> Aviation Club</h1>
+        <div class="form">
+            <form action="">
+                <div class="form-group">
+                <label class="label">Full Name (In English)</label>
+                <input class="input" type="text" id="full-name" placeholder="Enter Full Name" required>
+            </div>
+            <div class="form-group">
+                <label class="label">Phone Number</label>
+                <input class="input" type="text" id="phone-number" placeholder="Enter Phone Number" required>
+            </div>
+            <div class="form-group">
+                <label class="label">Email</label>
+                <input class="input" type="email" id="email" placeholder="Enter Email" required>
+            </div>
+            <div class="form-group">
+                <label class="label">Academic Year</label>
+                <select name="academic-year" id="academic-year" required>
+                    <option value="" disabled selected>Academic Year</option>
+                    <option value="Freshman">Freshman</option>
+                    <option value="Sophomore">Sophomore</option>
+                    <option value="Junior">Junior</option>
+                    <option value="Senior">Senior</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label class="label">Department</label>
+                <select name="department" id="department" required>
+                    <option value="" disabled selected>Department</option>
+                    <option value="Electrical Engineering">Electrical Engineering</option>
+                    <option value="Mechanical Engineering">Mechanical Engineering</option>
+                    <option value="Architecture Engineering">Architecture Engineering</option>
+                    <option value="Civil Engineering">Civil Engineering</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label class="label">First Preference</label>
+                <select name="first-preference" id="first-preference" required>
+                    <option value="" disabled selected>First Preference</option>
+                    <option value="Jet engine">Jet engine</option>
+                    <option value="Embedded Systems">Embedded Systems</option>
+                    <option value="Web development">Web development</option>
+                    <option value="Arduino">Arduino</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label class="label">Second Preference</label>
+                <select name="second-preference" id="second-preference" required>
+                    <option value="" disabled selected>Second Preference</option>
+                    <option value="Jet engine">Jet engine</option>
+                    <option value="Embedded Systems">Embedded Systems</option>
+                    <option value="Web development">Web development</option>
+                    <option value="Arduino">Arduino</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <button class="button" type="submit" onclick="register()">Register</button>
+            </div>
+            </form>
+        </div>
+    </div>
+</body>
+</html>

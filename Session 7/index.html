@@ -1,0 +1,32 @@
+<!-- HTML5 document type declaration: tells the browser to render in standards mode -->
+<!DOCTYPE html>
+<!-- Root element: lang="en" improves accessibility and helps search engines -->
+<html lang="en">
+<head>
+    <!-- Document metadata and resource links -->
+    <!-- UTF-8 charset: supports all Unicode characters including emojis and international text -->
+    <meta charset="UTF-8">
+    <!-- Viewport: ensures proper scaling on mobile devices; prevents zoom-to-fit on small screens -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Page title: appears in browser tab and search results -->
+    <title>JS Fetch API Demo</title>
+    <!-- External stylesheet: defines layout, colors, and visual styling -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Main content card: displays advice and triggers fetch on button click -->
+    <div class="container">
+        <h1>Advice of the Day</h1>
+        
+        <!-- Dynamic text area: updated by script.js with API response -->
+        <p id="advice-text">Click the button to fetch advice from the server...</p>
+        
+        <!-- Triggers fetch request to Advice Slip API -->
+        <button id="advice-btn">Get Advice!</button>
+    </div>
+
+    <!-- Application logic: fetches and displays advice from external API -->
+    <script src="script.js"></script>
+</body>
+</html>

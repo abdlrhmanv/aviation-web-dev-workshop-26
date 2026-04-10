@@ -1,0 +1,86 @@
+/* ==========================================================================
+   Base Layout - Body
+   Centers the entire page content using flexbox for a clean, centered layout
+   ========================================================================== */
+body {
+    /* System font stack: clean, readable sans-serif across all platforms */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    /* Light lavender-gray background for subtle contrast with the white card */
+    background-color: #f4f4f9;
+    /* Flexbox: enables centering of child elements */
+    display: flex;
+    /* Horizontal centering */
+    justify-content: center;
+    /* Vertical centering */
+    align-items: center;
+    /* Full viewport height: ensures content is centered on screen */
+    height: 100vh;
+    /* Removes default browser margin */
+    margin: 0;
+    /* Centers inline text within elements */
+    text-align: center;
+}
+
+/* ==========================================================================
+   Content Card - .container
+   White card that holds the advice text and button; provides visual hierarchy
+   ========================================================================== */
+.container {
+    background: white;
+    /* Generous padding for breathing room around content */
+    padding: 40px;
+    /* Rounded corners for a modern, soft appearance */
+    border-radius: 10px;
+    /* Subtle drop shadow: 0 horizontal, 4px vertical, 15px blur, 10% black */
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    /* Caps width on large screens for optimal readability */
+    max-width: 500px;
+    /* Responsive: uses 90% of parent on small screens */
+    width: 90%;
+}
+
+/* Page heading: dark gray for strong contrast and readability */
+h1 {
+    color: #333;
+    margin-bottom: 10px;
+}
+
+/* ==========================================================================
+   Dynamic Advice Text - #advice-text
+   Styled for the API-fetched content; updated by script.js
+   ========================================================================== */
+#advice-text {
+    font-size: 22px;
+    /* Medium gray: softer than heading, still readable */
+    color: #555;
+    /* Reserves space to prevent layout jump when content loads or changes */
+    min-height: 70px;
+    margin-bottom: 25px;
+    font-style: italic;
+    font-weight: bold;
+}
+
+/* ==========================================================================
+   Primary Button - Get Advice
+   Call-to-action styling with hover feedback
+   ========================================================================== */
+button {
+    /* Bootstrap-style success green */
+    background-color: #28a745;
+    color: white;
+    /* Removes default border for flat design */
+    border: none;
+    /* 12px top/bottom, 25px left/right */
+    padding: 12px 25px;
+    font-size: 18px;
+    border-radius: 5px;
+    /* Pointer cursor indicates clickability */
+    cursor: pointer;
+    /* Smooth 0.3s transition for hover state */
+    transition: 0.3s;
+}
+
+/* Darker green on hover for visual feedback */
+button:hover {
+    background-color: #218838;
+}
