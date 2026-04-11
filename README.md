@@ -50,20 +50,17 @@ Web Development Workshop 26'/
 │   │   └── Task6/                # Conditions / Rock Paper Scissors
 │   └── README.md
 ├── Session 5/
+│   ├── calculator/                 # Phone-style calculator (index.html, style.css, script.js)
 │   ├── Session 5.pdf
 │   └── README.md
 ├── Session 6/
+│   ├── Tasks/
+│   │   ├── Task 1/                 # Arrays & loops (index.html + PNG)
+│   │   ├── Task 2/                 # DOM + setTimeout cart demo
+│   │   └── Task 3/                 # RPS + score, reset confirm, Backspace (HTML/CSS/JS, imgs/)
 │   ├── Session 6.pdf
 │   └── README.md
-├── Session 7/
-│   ├── index.html                  # Fetch API demo (“Advice of the Day”)
-│   ├── style.css
-│   ├── script.js
-│   ├── script_completed.js
-│   ├── .vscode/launch.json
-│   └── README.md
-├── README.md                       # ← You are here
-└── ...                             # Future sessions may be added here
+└── README.md                       # ← You are here
 ```
 
 ---
@@ -77,11 +74,10 @@ Web Development Workshop 26'/
 | 02  | **CSS**            | Styling the registration page (`Task/`)                                     | ✅ Done |
 | 03  | **Layout**         | Multi-section catering page with HTML and CSS (`Task/`)                     | ✅ Done |
 | 04  | **JavaScript intro** | Basics, numbers, strings, DOM page, variables (calculator), conditions (RPS) | ✅ Done |
-| 05  | **Session 5**      | Slides / notes only (`Session 5.pdf`)                                       | ✅ Done |
-| 06  | **Session 6**      | Slides / notes only (`Session 6.pdf`)                                       | ✅ Done |
-| 07  | **JavaScript**     | DOM + Fetch API demo (Advice Slip API)                                      | ✅ Done |
+| 05  | **Calculator UI**  | Mobile-style calculator (`calculator/`) + `Session 5.pdf`                     | ✅ Done |
+| 06  | **JS practice**    | Arrays/loops, timed DOM, RPS with score & reset UI (`Tasks/Task 1–3`) + PDF   | ✅ Done |
 
-> This table is updated as the workshop progresses.
+> The workshop material is **complete**: Intro plus **Sessions 1–6** (no further sessions in this repo).
 
 ---
 
@@ -96,7 +92,6 @@ Some **documentation**, **README** text, or **inline comments** may have been dr
 | Category            | Tools                                                                 |
 | :------------------ | :-------------------------------------------------------------------- |
 | **Languages**       | HTML5 · CSS3 · JavaScript                                             |
-| **APIs**            | Public REST (e.g. Advice Slip API in Session 7)                       |
 | **Environment**     | Linux · VS Code · modern browser                                      |
 | **Version control** | Git and GitHub (optional)                                             |
 
@@ -118,9 +113,10 @@ python3 -m http.server 8080
 
 **Notes**
 
-- Sessions 1–3 and 7: open the listed `index.html` in a browser; keep `style.css`, `script.js`, and `img/` paths unchanged.
+- Sessions 1–3: open the listed `index.html` in a browser; keep `style.css`, `script.js`, and `img/` paths unchanged.
 - **Session 4:** Tasks 1–2 use `script.js` in the devtools console; Tasks 3–6 open each task’s `index.html`.
-- Session 7 needs **network access** for the Advice Slip API.
+- **Session 5:** open `Session 5/calculator/index.html` (no build step; works offline).
+- **Session 6:** open each task’s `index.html` under `Session 6/Tasks/` (Task 3 uses linked `style.css` and `script.js`).
 
 ---
 
