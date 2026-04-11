@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+</head>
+<body>
+    <div id="display" style="min-height:1.5em;margin-bottom:0.5em;font-family:monospace;">0</div>
+    <div>
+        <button type="button" onclick="clearLast()">C</button>
+        <button type="button" onclick="clearAll()">AC</button>
+        <button type="button" onclick="appendOp('%')">%</button>
+        <button type="button" onclick="appendOp('/')">÷</button>
+        <br>
+        <button type="button" onclick="appendDigit('7')">7</button>
+        <button type="button" onclick="appendDigit('8')">8</button>
+        <button type="button" onclick="appendDigit('9')">9</button>
+        <button type="button" onclick="appendOp('*')">x</button>
+        <br>
+        <button type="button" onclick="appendDigit('4')">4</button>
+        <button type="button" onclick="appendDigit('5')">5</button>
+        <button type="button" onclick="appendDigit('6')">6</button>
+        <button type="button" onclick="appendOp('-')">-</button>
+        <br>
+        <button type="button" onclick="appendDigit('1')">1</button>
+        <button type="button" onclick="appendDigit('2')">2</button>
+        <button type="button" onclick="appendDigit('3')">3</button>
+        <button type="button" onclick="appendOp('+')">+</button>
+        <br>
+        <button type="button" onclick="toggleSign()">+/-</button>
+        <button type="button" onclick="appendDigit('0')">0</button>
+        <button type="button" onclick="appendDot()">.</button>
+        <button type="button" onclick="equals()">=</button>
+    </div>
+    <script>
+        let result = "";
+
+        function updateDisplay() {
+            const el = document.getElementById("display");
+            const text = result.trim();
+            el.textContent = text === "" || text === "Error" ? (text === "Error" ? "Error" : "0") : text;
+        }
+
+        function clearAll() {
+            result = "";
+            updateDisplay();
+        }
+
+        function clearLast() {
+            if (result === "Error") {
+                clearAll();
+                return;
+            }
+            result = result.slice(0, -1);
+            updateDisplay();
+        }
+
+        function appendDigit(d) {
+            if (result === "Error") result = "";
+            result += d;
+            updateDisplay();
+        }
+
+        function appendOp(op) {
+            if (result === "Error") result = "";
+            result = result.replace(/\s+$/, "");
+            if (result === "") return;
+            result = result.replace(/\s*[+\-*/%]\s*$/, "");
+            result += " " + op + " ";
+            updateDisplay();
+        }
+
+        function appendDot() {
+            if (result === "Error") result = "";
+            const parts = result.trim().split(/\s+/);
+            const current = parts[parts.length - 1] || "";
+            if (current.includes(".")) return;
+            if (current === "" || /[+\-*/%]$/.test(result.trim())) {
+                result += "0.";
+            } else {
+                result += ".";
+            }
+            updateDisplay();
+        }
+
+        function toggleSign() {
+            if (result === "Error") {
+                clearAll();
+                return;
+            }
+            const next = result.replace(/(-?\d+\.?\d*)\s*$/, function (_, n) {
+                return String(-parseFloat(n));
+            });
+            result = next;
+            updateDisplay();
+        }
+
+        function equals() {
+            if (result === "Error" || result.trim() === "") return;
+            let expr = result.replace(/\s+/g, "");
+            expr = expr.replace(/[+\-*/%]+$/, "");
+            if (expr === "") return;
+            if (!/^[\d+\-*/%.]+$/.test(expr)) {
+                result = "Error";
+                updateDisplay();
+                return;
+            }
+            try {
+                const value = Function('"use strict"; return (' + expr + ")")();
+                if (typeof value !== "number" || !Number.isFinite(value)) {
+                    result = "Error";
+                } else {
+                    result = String(value);
+                }
+            } catch (e) {
+                result = "Error";
+            }
+            updateDisplay();
+        }
+    </script>
+</body>
+</html>

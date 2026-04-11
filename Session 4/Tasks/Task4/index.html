@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="script.js"></script>
+    <style>
+        .addToCart-btn {
+            background-color: green;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        .buyNow-btn {
+            background-color: blue;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+    </style>
+</head>
+<body>
+    <h1>Adults Plain Cotton T-shirt</h1>
+    <p>Price: $7.99</p>
+    <button 
+    class="addToCart-btn"
+    onclick="alert('Added to Cart')">Add to Cart</button>
+    <button 
+    class="buyNow-btn"
+    onclick="console.log('Loading...');
+    alert('Purchased Successfully');
+    ">Buy Now</button>
+</body>
+</html>

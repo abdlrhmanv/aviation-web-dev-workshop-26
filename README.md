@@ -41,7 +41,13 @@ Web Development Workshop 26'/
 │   ├── session3.pdf
 │   └── README.md
 ├── Session 4/
-│   ├── session4 .pdf               # Note: space before .pdf
+│   ├── Tasks/
+│   │   ├── Task1/                # JS basics (script.js + worksheet PNG)
+│   │   ├── Task2/                # Numbers (script.js + PNG)
+│   │   ├── Task3/                # Strings (index.html, script.js, PNG)
+│   │   ├── Task4/                # HTML + CSS + JS (index.html, PNG)
+│   │   ├── Task5/                # Variables / calculator (index.html, PNG)
+│   │   └── Task6/                # Conditions / Rock Paper Scissors
 │   └── README.md
 ├── Session 5/
 │   ├── Session 5.pdf
@@ -70,7 +76,7 @@ Web Development Workshop 26'/
 | 01  | **HTML basics**    | Structure, media, links, buttons; Aviation Club form (Tasks 1–2)            | ✅ Done |
 | 02  | **CSS**            | Styling the registration page (`Task/`)                                     | ✅ Done |
 | 03  | **Layout**         | Multi-section catering page with HTML and CSS (`Task/`)                     | ✅ Done |
-| 04  | **Session 4**      | Slides / notes only (`session4 .pdf`)                                       | ✅ Done |
+| 04  | **JavaScript intro** | Basics, numbers, strings, DOM page, variables (calculator), conditions (RPS) | ✅ Done |
 | 05  | **Session 5**      | Slides / notes only (`Session 5.pdf`)                                       | ✅ Done |
 | 06  | **Session 6**      | Slides / notes only (`Session 6.pdf`)                                       | ✅ Done |
 | 07  | **JavaScript**     | DOM + Fetch API demo (Advice Slip API)                                      | ✅ Done |
@@ -113,6 +119,7 @@ python3 -m http.server 8080
 **Notes**
 
 - Sessions 1–3 and 7: open the listed `index.html` in a browser; keep `style.css`, `script.js`, and `img/` paths unchanged.
+- **Session 4:** Tasks 1–2 use `script.js` in the devtools console; Tasks 3–6 open each task’s `index.html`.
 - Session 7 needs **network access** for the Advice Slip API.
 
 ---
@@ -130,4 +137,3 @@ python3 -m http.server 8080
 <p align="center">
   Made with ❤️ by <strong>Abdlrhman Ismail</strong>
 </p>
-# aviation-web-dev-workshop-26
