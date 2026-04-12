@@ -24,6 +24,7 @@ I'm **Abdlrhman Ismail**, a Senior Computer Engineering student at **Ain Shams U
 
 ```
 Web Development Workshop 26'/
+├── portfolio/                      # Final task: single-page static portfolio (index.html)
 ├── Intro Session/
 │   ├── INTRO.pdf
 │   └── README.md
@@ -117,6 +118,7 @@ python3 -m http.server 8080
 - **Session 4:** Tasks 1–2 use `script.js` in the devtools console; Tasks 3–6 open each task’s `index.html`.
 - **Session 5:** open `Session 5/calculator/index.html` (no build step; works offline).
 - **Session 6:** open each task’s `index.html` under `Session 6/Tasks/` (Task 3 uses linked `style.css` and `script.js`).
+- **Portfolio (final task):** open [`portfolio/index.html`](portfolio/index.html) in a browser.
 
 ---
 
